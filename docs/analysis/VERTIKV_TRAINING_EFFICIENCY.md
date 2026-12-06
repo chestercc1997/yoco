@@ -1,6 +1,6 @@
 # YOCO 与 VertiKV 的末段训练效率
 
-**历史 softmax 对照中，400M gRet 的 A/B 相对各自实验的 baseline 得分为 1.725× 和 1.780×。同档 SWA 的 A/B 分别为 0.950× 和 0.904×。** 新配方使用同一评分公式。 [新版 160M 结果](../160m/results.md) · [新版 400M 结果](../400m/results.md)
+**历史 softmax 对照中，400M gRet 的 A/B 相对各自实验的 baseline 得分为 1.725× 和 1.780×。同档 SWA 的 A/B 分别为 0.950× 和 0.904×。** 新配方使用同一评分公式。 [新版 160M 结果](../160m/results.md) · [新版 400M 结果](../400m/results.md) · [新版 830M 结果](../830m/results.md) · [三档训练效率对照](../tutorials/YOCO_PRETRAINING_PLAYBOOK.md#5-现在的结果支持什么)
 
 ## 计算口径
 

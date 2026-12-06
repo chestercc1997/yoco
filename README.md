@@ -12,6 +12,10 @@
 
 400M 的 SWA 和 gRet 各三组均已完成训练，包括 baseline 和 raw A/B。 [最终结果和曲线](docs/400m/results.md) · [六组配置与八卡启动命令](scripts/README.md#400m-六组训练)
 
+830M 的新版 baseline 与 raw A/B 使用同架构配对训练。 [最新结果和冻结配置](docs/830m/results.md)
+
+[从 YOCO 实验学习大模型预训练](docs/tutorials/YOCO_PRETRAINING_PLAYBOOK.md)涵盖配方核对、曲线诊断，以及如何用对照实验验证改进。
+
 ## 从原始数据到训练
 
 在仓库根目录使用项目的 Python 环境。A100 环境定义见 [environment.a100.yml](environment.a100.yml)。以下示例假定已下载锁定版本的原始 parquet。六份配置共用一份样本清单，只需准备一次。准备脚本支持通过省略 `--offline` 下载原始分片。
@@ -36,7 +40,7 @@ torchrun --standalone --nproc-per-node=8 -m runtime.train \
 | --- | --- |
 | gRet 160M 和 400M，SWA 160M | 九组均完成 40,000 步与八项下游评测。[九组汇总](evaluation/model_comparison_20261111/README.md) · [gRet 160M](evaluation/ab_baseline_20261104/README.md) · [gRet 400M](evaluation/gret_400m_3way_20261108T194918Z/README.md) · [SWA 160M](evaluation/swa_160m_ab_20261107/README.md) |
 | SWA 400M baseline / A / B | 三组均完成 40,000 步与八项下游评测。[曲线与原始指标](evaluation/swa_400m_ab_20261111T054430Z/README.md) |
-| 830M baseline | SWA 已完成。gRet 在第 9793 步出现非有限前向后暂停，状态写入修复已通过原失败批次回放，可恢复的完整 checkpoint 在第 5004 步。[数值审计](docs/analysis/YOCO_BASELINE_AUDIT.md) · [队列记录](docs/history/BASELINE_830M_QUEUE.md) |
+| 历史 830M baseline | 历史 SWA 已完成。历史 gRet 在第 9793 步出现非有限前向后暂停，状态写入修复已通过原失败批次回放。[数值审计](docs/analysis/YOCO_BASELINE_AUDIT.md) · [历史队列记录](docs/history/BASELINE_830M_QUEUE.md) |
 | 早期 YOCO / Transformer 对比 | 32 张 V100 上的训练、下游与推理测量。[实验报告](evaluation/YOCO_BASELINE_REPORT.md) · [2K 推理](evaluation/INFERENCE_2K_32GPU.md) · [长上下文推理](evaluation/LONG_CONTEXT_INFERENCE.md) |
 
 ## 仓库导航
