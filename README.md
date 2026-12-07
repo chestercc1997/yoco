@@ -12,7 +12,7 @@
 
 400M 的 SWA 和 gRet 各三组均已完成训练，包括 baseline 和 raw A/B。 [最终结果和曲线](docs/400m/results.md) · [六组配置与八卡启动命令](scripts/README.md#400m-六组训练)
 
-830M 的新版 baseline 与 raw A/B 使用同架构配对训练。 [最新结果和冻结配置](docs/830m/results.md)
+830M 的新版 baseline 与 raw A/B 共六组，均已完成训练及八项全量下游评测。 [最终结果、训练曲线和冻结配置](docs/830m/results.md)
 
 [从 YOCO 实验学习大模型预训练](docs/tutorials/YOCO_PRETRAINING_PLAYBOOK.md)涵盖配方核对、曲线诊断，以及如何用对照实验验证改进。
 
