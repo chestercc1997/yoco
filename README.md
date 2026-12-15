@@ -10,6 +10,8 @@
 
 160M 的 SWA 和 gRet 各四组均已完成，包括 baseline、raw A/B 和双查询深度注意力 C。[最终结果和曲线](docs/160m/results.md) · [八份配置与训练配方](docs/160m/README.md) · [四组设计](docs/160m/fusion.md)
 
+160M BF16 的 SWA 和 gRet 共 12 组已完成训练及每组八项全量下游评测。[BF16 结果、训练曲线和逐任务成绩](evaluation/160m_bf16_kv_20261215/README.md)
+
 400M 的 SWA 和 gRet 各三组均已完成训练，包括 baseline 和 raw A/B。 [最终结果和曲线](docs/400m/results.md) · [六组配置与八卡启动命令](scripts/README.md#400m-六组训练)
 
 830M 的新版 baseline 与 raw A/B 共六组，均已完成训练及八项全量下游评测。 [最终结果、训练曲线和冻结配置](docs/830m/results.md)
