@@ -1,0 +1,16 @@
+{
+  "source_head": "ff7d2831d75ba7763c070d4703dec905f7cd6c8b",
+  "release_manifest_sha256": "a3aadebae3cb0a2b4974957dd68db216eec8c37657a89b42daa0e9fc8f75b24b",
+  "variants": [
+    "shared_full"
+  ],
+  "data_manifest_sha256": "65b10ebde8ab2c9d3d5b135f021b5490884b2c674fd7767b25c2ff0ccd8431c6",
+  "sequence_length": 4096,
+  "global_batch_sequences": 128,
+  "total_steps": 5120,
+  "training_precision": "bf16",
+  "seed": 0,
+  "self_decoder": "1-16 full causal",
+  "cross_decoder": "17-32 shared layer 17 KV",
+  "parent_manifest": "02f4785b244daa1c48d83eb125849798c67701605ae3714a1949313e9f687f39"
+}

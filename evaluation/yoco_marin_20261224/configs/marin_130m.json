@@ -1,0 +1,32 @@
+{
+  "shared": {
+    "sequence_length": 4096,
+    "layers": 32,
+    "vocabulary_size": 128256,
+    "initializer_range": 0.02,
+    "rms_norm_epsilon": 1e-05,
+    "rope_theta": 10000.0,
+    "beta1": 0.9,
+    "beta2": 0.98,
+    "max_gradient_norm": 1.0,
+    "data_mixture_weights": {
+      "dclm_baseline": 3.8,
+      "starcoderdata": 0.25,
+      "proofpile_2": 0.055
+    }
+  },
+  "models": {
+    "130m": {
+      "hidden_dimension": 512,
+      "intermediate_dimension": 2048,
+      "attention_heads": 8,
+      "kv_heads": 8,
+      "total_steps": 5120,
+      "global_batch_sequences": 128,
+      "learning_rate": 0.008,
+      "weight_decay": 0.1,
+      "epsilon": 1e-20,
+      "warmup_steps": 2000
+    }
+  }
+}

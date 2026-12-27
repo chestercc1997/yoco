@@ -1,0 +1,529 @@
+{
+  "yoco_baseline": {
+    "model": {
+      "checkpoint_sha256": "fa1b7368e6898248ebec7ad390bfa6f3be461154523fb4c95348102245955437",
+      "step": 5120,
+      "model_size": "130m",
+      "variant": "yoco_baseline",
+      "model_config": {
+        "vocab_size": 128256,
+        "sequence_length": 4096,
+        "hidden_size": 512,
+        "intermediate_size": 2048,
+        "num_layers": 32,
+        "num_heads": 8,
+        "num_kv_heads": 8,
+        "initializer_range": 0.02,
+        "rms_norm_epsilon": 1e-05,
+        "rope_theta": 10000.0,
+        "variant": "yoco_baseline",
+        "activation_checkpointing": false,
+        "attention_backend": "sdpa"
+      },
+      "training_identity": {
+        "run_id": "marin-yoco-130m-1x-bf16-v1",
+        "nnodes": 1,
+        "gpus_per_node": 8,
+        "world_size": 8,
+        "variant": "yoco_baseline",
+        "model_size": "130m",
+        "seed": 0,
+        "precision": "bf16",
+        "micro_batch_size": 1,
+        "global_batch_size": 128,
+        "activation_checkpointing": true,
+        "data_sha256": "65b10ebde8ab2c9d3d5b135f021b5490884b2c674fd7767b25c2ff0ccd8431c6",
+        "recipe_sha256": "6e29565b3807089752d425dde18a0ba9f01a14ddf12b84ccd2929e042d353730",
+        "code_manifest_sha256": "02f4785b244daa1c48d83eb125849798c67701605ae3714a1949313e9f687f39",
+        "backend": "nccl",
+        "stage_policy": "staged",
+        "training_protocol": "levanter_aligned_v1",
+        "sampling_plan_sha256": "2f47ce50faa29c58c730ae23217bfaed4e2448e009d24b9305fdec28799d86a5"
+      },
+      "partial_checkpoint": false
+    },
+    "tokenizer_sha256": "76e48799b099d43365bd24ccd8ecc5aedac831718da780552f03b0a6eb4412aa",
+    "tasks": {
+      "arc_challenge": {
+        "n": 1172,
+        "metric": "acc_norm",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "2e5a91aed02003ce470a2553b809f0c396af60969efdcf8ba6e6404cefc4ed48"
+      },
+      "arc_easy": {
+        "n": 2376,
+        "metric": "acc_norm",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "207a66660d55a2237275d7eef8a61747e87c5612aef5c05e81c9abf5771d3785"
+      },
+      "boolq": {
+        "n": 3270,
+        "metric": "acc",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "5f7d19338243a315ccb660d8fd5daf0898a13c29c653f3c5f7bb2355a5ff2818"
+      },
+      "hellaswag": {
+        "n": 10042,
+        "metric": "acc_norm",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "e61554d29b5f7775aad25424e34ec2ebda5a954e1cb4f41924e8dd6c7cdd7235"
+      },
+      "openbookqa": {
+        "n": 500,
+        "metric": "acc_norm",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "826f76645d584172920edd395573807f545ff10a9211dd5ca821453f4b2d4a51"
+      },
+      "piqa": {
+        "n": 1838,
+        "metric": "acc_norm",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "176d08e19683193eb344d789c80c29d6f20e68694a0922fe6a4d1632a65ba9c7"
+      },
+      "sciq": {
+        "n": 1000,
+        "metric": "acc_norm",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "56da8a138b37b4ae267b9f99044eb041ea867773e4cacbb790b1d02cf946b664"
+      },
+      "winogrande": {
+        "n": 1267,
+        "metric": "acc",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "3e4c1be6505ca392b3bfea3a283ca30462f749d22577aae28b4b814d83f58828"
+      }
+    }
+  },
+  "yoco_A": {
+    "model": {
+      "checkpoint_sha256": "30a647028bedc5b2d3720de9db451f775390ae3030acb4bceec6c8862dfef45a",
+      "step": 5120,
+      "model_size": "130m",
+      "variant": "yoco_A",
+      "model_config": {
+        "vocab_size": 128256,
+        "sequence_length": 4096,
+        "hidden_size": 512,
+        "intermediate_size": 2048,
+        "num_layers": 32,
+        "num_heads": 8,
+        "num_kv_heads": 8,
+        "initializer_range": 0.02,
+        "rms_norm_epsilon": 1e-05,
+        "rope_theta": 10000.0,
+        "variant": "yoco_A",
+        "activation_checkpointing": false,
+        "attention_backend": "sdpa"
+      },
+      "training_identity": {
+        "run_id": "marin-yoco-130m-1x-bf16-v1",
+        "nnodes": 1,
+        "gpus_per_node": 8,
+        "world_size": 8,
+        "variant": "yoco_A",
+        "model_size": "130m",
+        "seed": 0,
+        "precision": "bf16",
+        "micro_batch_size": 1,
+        "global_batch_size": 128,
+        "activation_checkpointing": true,
+        "data_sha256": "65b10ebde8ab2c9d3d5b135f021b5490884b2c674fd7767b25c2ff0ccd8431c6",
+        "recipe_sha256": "6e29565b3807089752d425dde18a0ba9f01a14ddf12b84ccd2929e042d353730",
+        "code_manifest_sha256": "02f4785b244daa1c48d83eb125849798c67701605ae3714a1949313e9f687f39",
+        "backend": "nccl",
+        "stage_policy": "staged",
+        "training_protocol": "levanter_aligned_v1",
+        "sampling_plan_sha256": "2f47ce50faa29c58c730ae23217bfaed4e2448e009d24b9305fdec28799d86a5"
+      },
+      "partial_checkpoint": false
+    },
+    "tokenizer_sha256": "76e48799b099d43365bd24ccd8ecc5aedac831718da780552f03b0a6eb4412aa",
+    "tasks": {
+      "arc_challenge": {
+        "n": 1172,
+        "metric": "acc_norm",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "2e5a91aed02003ce470a2553b809f0c396af60969efdcf8ba6e6404cefc4ed48"
+      },
+      "arc_easy": {
+        "n": 2376,
+        "metric": "acc_norm",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "207a66660d55a2237275d7eef8a61747e87c5612aef5c05e81c9abf5771d3785"
+      },
+      "boolq": {
+        "n": 3270,
+        "metric": "acc",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "5f7d19338243a315ccb660d8fd5daf0898a13c29c653f3c5f7bb2355a5ff2818"
+      },
+      "hellaswag": {
+        "n": 10042,
+        "metric": "acc_norm",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "e61554d29b5f7775aad25424e34ec2ebda5a954e1cb4f41924e8dd6c7cdd7235"
+      },
+      "openbookqa": {
+        "n": 500,
+        "metric": "acc_norm",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "826f76645d584172920edd395573807f545ff10a9211dd5ca821453f4b2d4a51"
+      },
+      "piqa": {
+        "n": 1838,
+        "metric": "acc_norm",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "176d08e19683193eb344d789c80c29d6f20e68694a0922fe6a4d1632a65ba9c7"
+      },
+      "sciq": {
+        "n": 1000,
+        "metric": "acc_norm",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "56da8a138b37b4ae267b9f99044eb041ea867773e4cacbb790b1d02cf946b664"
+      },
+      "winogrande": {
+        "n": 1267,
+        "metric": "acc",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "3e4c1be6505ca392b3bfea3a283ca30462f749d22577aae28b4b814d83f58828"
+      }
+    }
+  },
+  "yoco_B": {
+    "model": {
+      "checkpoint_sha256": "75c81ec7b81e2c78d3a8b42231e5cd65ca9327ac49736bb71daae90da96af09a",
+      "step": 5120,
+      "model_size": "130m",
+      "variant": "yoco_B",
+      "model_config": {
+        "vocab_size": 128256,
+        "sequence_length": 4096,
+        "hidden_size": 512,
+        "intermediate_size": 2048,
+        "num_layers": 32,
+        "num_heads": 8,
+        "num_kv_heads": 8,
+        "initializer_range": 0.02,
+        "rms_norm_epsilon": 1e-05,
+        "rope_theta": 10000.0,
+        "variant": "yoco_B",
+        "activation_checkpointing": false,
+        "attention_backend": "sdpa"
+      },
+      "training_identity": {
+        "run_id": "marin-yoco-130m-1x-bf16-v1",
+        "nnodes": 1,
+        "gpus_per_node": 8,
+        "world_size": 8,
+        "variant": "yoco_B",
+        "model_size": "130m",
+        "seed": 0,
+        "precision": "bf16",
+        "micro_batch_size": 1,
+        "global_batch_size": 128,
+        "activation_checkpointing": true,
+        "data_sha256": "65b10ebde8ab2c9d3d5b135f021b5490884b2c674fd7767b25c2ff0ccd8431c6",
+        "recipe_sha256": "6e29565b3807089752d425dde18a0ba9f01a14ddf12b84ccd2929e042d353730",
+        "code_manifest_sha256": "02f4785b244daa1c48d83eb125849798c67701605ae3714a1949313e9f687f39",
+        "backend": "nccl",
+        "stage_policy": "staged",
+        "training_protocol": "levanter_aligned_v1",
+        "sampling_plan_sha256": "2f47ce50faa29c58c730ae23217bfaed4e2448e009d24b9305fdec28799d86a5"
+      },
+      "partial_checkpoint": false
+    },
+    "tokenizer_sha256": "76e48799b099d43365bd24ccd8ecc5aedac831718da780552f03b0a6eb4412aa",
+    "tasks": {
+      "arc_challenge": {
+        "n": 1172,
+        "metric": "acc_norm",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "2e5a91aed02003ce470a2553b809f0c396af60969efdcf8ba6e6404cefc4ed48"
+      },
+      "arc_easy": {
+        "n": 2376,
+        "metric": "acc_norm",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "207a66660d55a2237275d7eef8a61747e87c5612aef5c05e81c9abf5771d3785"
+      },
+      "boolq": {
+        "n": 3270,
+        "metric": "acc",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "5f7d19338243a315ccb660d8fd5daf0898a13c29c653f3c5f7bb2355a5ff2818"
+      },
+      "hellaswag": {
+        "n": 10042,
+        "metric": "acc_norm",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "e61554d29b5f7775aad25424e34ec2ebda5a954e1cb4f41924e8dd6c7cdd7235"
+      },
+      "openbookqa": {
+        "n": 500,
+        "metric": "acc_norm",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "826f76645d584172920edd395573807f545ff10a9211dd5ca821453f4b2d4a51"
+      },
+      "piqa": {
+        "n": 1838,
+        "metric": "acc_norm",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "176d08e19683193eb344d789c80c29d6f20e68694a0922fe6a4d1632a65ba9c7"
+      },
+      "sciq": {
+        "n": 1000,
+        "metric": "acc_norm",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "56da8a138b37b4ae267b9f99044eb041ea867773e4cacbb790b1d02cf946b664"
+      },
+      "winogrande": {
+        "n": 1267,
+        "metric": "acc",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "3e4c1be6505ca392b3bfea3a283ca30462f749d22577aae28b4b814d83f58828"
+      }
+    }
+  },
+  "baseline": {
+    "model": {
+      "checkpoint_sha256": "e83026dc96df887e6e035c8c612b8047a0f0f9eddfc7428d61d5e1b66e8fc1c9",
+      "step": 5120,
+      "model_size": "130m",
+      "variant": "baseline",
+      "model_config": {
+        "vocab_size": 128256,
+        "sequence_length": 4096,
+        "hidden_size": 512,
+        "intermediate_size": 2048,
+        "num_layers": 32,
+        "num_heads": 8,
+        "num_kv_heads": 8,
+        "initializer_range": 0.02,
+        "rms_norm_epsilon": 1e-05,
+        "rope_theta": 10000.0,
+        "variant": "baseline",
+        "activation_checkpointing": false,
+        "attention_backend": "sdpa"
+      },
+      "training_identity": {
+        "run_id": "marin-yoco-130m-1x-bf16-v1",
+        "nnodes": 1,
+        "gpus_per_node": 8,
+        "world_size": 8,
+        "variant": "baseline",
+        "model_size": "130m",
+        "seed": 0,
+        "precision": "bf16",
+        "micro_batch_size": 1,
+        "global_batch_size": 128,
+        "activation_checkpointing": true,
+        "data_sha256": "65b10ebde8ab2c9d3d5b135f021b5490884b2c674fd7767b25c2ff0ccd8431c6",
+        "recipe_sha256": "6e29565b3807089752d425dde18a0ba9f01a14ddf12b84ccd2929e042d353730",
+        "code_manifest_sha256": "02f4785b244daa1c48d83eb125849798c67701605ae3714a1949313e9f687f39",
+        "backend": "nccl",
+        "stage_policy": "staged",
+        "training_protocol": "levanter_aligned_v1",
+        "sampling_plan_sha256": "2f47ce50faa29c58c730ae23217bfaed4e2448e009d24b9305fdec28799d86a5"
+      },
+      "partial_checkpoint": false
+    },
+    "tokenizer_sha256": "76e48799b099d43365bd24ccd8ecc5aedac831718da780552f03b0a6eb4412aa",
+    "tasks": {
+      "arc_challenge": {
+        "n": 1172,
+        "metric": "acc_norm",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "2e5a91aed02003ce470a2553b809f0c396af60969efdcf8ba6e6404cefc4ed48"
+      },
+      "arc_easy": {
+        "n": 2376,
+        "metric": "acc_norm",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "207a66660d55a2237275d7eef8a61747e87c5612aef5c05e81c9abf5771d3785"
+      },
+      "boolq": {
+        "n": 3270,
+        "metric": "acc",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "5f7d19338243a315ccb660d8fd5daf0898a13c29c653f3c5f7bb2355a5ff2818"
+      },
+      "hellaswag": {
+        "n": 10042,
+        "metric": "acc_norm",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "e61554d29b5f7775aad25424e34ec2ebda5a954e1cb4f41924e8dd6c7cdd7235"
+      },
+      "openbookqa": {
+        "n": 500,
+        "metric": "acc_norm",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "826f76645d584172920edd395573807f545ff10a9211dd5ca821453f4b2d4a51"
+      },
+      "piqa": {
+        "n": 1838,
+        "metric": "acc_norm",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "176d08e19683193eb344d789c80c29d6f20e68694a0922fe6a4d1632a65ba9c7"
+      },
+      "sciq": {
+        "n": 1000,
+        "metric": "acc_norm",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "56da8a138b37b4ae267b9f99044eb041ea867773e4cacbb790b1d02cf946b664"
+      },
+      "winogrande": {
+        "n": 1267,
+        "metric": "acc",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "3e4c1be6505ca392b3bfea3a283ca30462f749d22577aae28b4b814d83f58828"
+      }
+    }
+  },
+  "shared_full": {
+    "model": {
+      "checkpoint_sha256": "a874405254324db6bf3b128a7eb61830414672e853ca4c6da6e029f858553392",
+      "step": 5120,
+      "model_size": "130m",
+      "variant": "shared_full",
+      "model_config": {
+        "vocab_size": 128256,
+        "sequence_length": 4096,
+        "hidden_size": 512,
+        "intermediate_size": 2048,
+        "num_layers": 32,
+        "num_heads": 8,
+        "num_kv_heads": 8,
+        "initializer_range": 0.02,
+        "rms_norm_epsilon": 1e-05,
+        "rope_theta": 10000.0,
+        "variant": "shared_full",
+        "activation_checkpointing": false,
+        "attention_backend": "sdpa"
+      },
+      "training_identity": {
+        "run_id": "marin-yoco-130m-1x-bf16-v1",
+        "nnodes": 1,
+        "gpus_per_node": 8,
+        "world_size": 8,
+        "variant": "shared_full",
+        "model_size": "130m",
+        "seed": 0,
+        "precision": "bf16",
+        "micro_batch_size": 1,
+        "global_batch_size": 128,
+        "activation_checkpointing": true,
+        "data_sha256": "65b10ebde8ab2c9d3d5b135f021b5490884b2c674fd7767b25c2ff0ccd8431c6",
+        "recipe_sha256": "6e29565b3807089752d425dde18a0ba9f01a14ddf12b84ccd2929e042d353730",
+        "code_manifest_sha256": "a3aadebae3cb0a2b4974957dd68db216eec8c37657a89b42daa0e9fc8f75b24b",
+        "backend": "nccl",
+        "stage_policy": "staged",
+        "training_protocol": "levanter_aligned_v1",
+        "sampling_plan_sha256": "2f47ce50faa29c58c730ae23217bfaed4e2448e009d24b9305fdec28799d86a5"
+      },
+      "partial_checkpoint": false
+    },
+    "tokenizer_sha256": "76e48799b099d43365bd24ccd8ecc5aedac831718da780552f03b0a6eb4412aa",
+    "tasks": {
+      "arc_challenge": {
+        "n": 1172,
+        "metric": "acc_norm",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "2e5a91aed02003ce470a2553b809f0c396af60969efdcf8ba6e6404cefc4ed48"
+      },
+      "arc_easy": {
+        "n": 2376,
+        "metric": "acc_norm",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "207a66660d55a2237275d7eef8a61747e87c5612aef5c05e81c9abf5771d3785"
+      },
+      "boolq": {
+        "n": 3270,
+        "metric": "acc",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "5f7d19338243a315ccb660d8fd5daf0898a13c29c653f3c5f7bb2355a5ff2818"
+      },
+      "hellaswag": {
+        "n": 10042,
+        "metric": "acc_norm",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "e61554d29b5f7775aad25424e34ec2ebda5a954e1cb4f41924e8dd6c7cdd7235"
+      },
+      "openbookqa": {
+        "n": 500,
+        "metric": "acc_norm",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "826f76645d584172920edd395573807f545ff10a9211dd5ca821453f4b2d4a51"
+      },
+      "piqa": {
+        "n": 1838,
+        "metric": "acc_norm",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "176d08e19683193eb344d789c80c29d6f20e68694a0922fe6a4d1632a65ba9c7"
+      },
+      "sciq": {
+        "n": 1000,
+        "metric": "acc_norm",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "56da8a138b37b4ae267b9f99044eb041ea867773e4cacbb790b1d02cf946b664"
+      },
+      "winogrande": {
+        "n": 1267,
+        "metric": "acc",
+        "precision": "fp32",
+        "truncated": 0,
+        "prompts_file_sha256": "3e4c1be6505ca392b3bfea3a283ca30462f749d22577aae28b4b814d83f58828"
+      }
+    }
+  },
+  "swa_shared_A": {
+    "file": "checkpoint_00040000.pt",
+    "step": 40000,
+    "sha256": "6b84b35ad37a523032e958a6dfacb41d9930b7622f7d3b201483dad32d21ea7d",
+    "fingerprint": "029ac97e43fa4ade2def4f8dcfa6b6a1d4eba646734238f29411f5d4e4854c4a"
+  },
+  "swa_shared_B": {
+    "file": "checkpoint_00040000.pt",
+    "step": 40000,
+    "sha256": "73238f82c5d3db0eae32bd0a7830c31ad032a09a46bc7d49f260954147b20ff0",
+    "fingerprint": "8da04b1aab8eb4907a12bc915d2a0ebaeb5c91871e42c09a6f01d189b6b07408"
+  }
+}

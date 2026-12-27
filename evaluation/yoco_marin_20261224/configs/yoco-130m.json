@@ -1,0 +1,35 @@
+{
+  "source_head": "ff7d2831d75ba7763c070d4703dec905f7cd6c8b",
+  "release_manifest_sha256": "02f4785b244daa1c48d83eb125849798c67701605ae3714a1949313e9f687f39",
+  "variants": [
+    "yoco_baseline",
+    "yoco_A",
+    "yoco_B"
+  ],
+  "self_decoder": {
+    "layers": 16,
+    "attention": "swa",
+    "window": 1024
+  },
+  "cross_decoder": {
+    "layers": 16,
+    "attention": "causal_shared_kv"
+  },
+  "kv_projections": {
+    "yoco_baseline": "last_self_layer",
+    "yoco_A": "independent_per_source_raw_global",
+    "yoco_B": "independent_per_source_raw_conditional"
+  },
+  "total_parameters": {
+    "yoco_baseline": 257721344,
+    "yoco_A": 265593360,
+    "yoco_B": 265593872
+  },
+  "baseline_core_parameters": 126353408,
+  "data_manifest_sha256": "65b10ebde8ab2c9d3d5b135f021b5490884b2c674fd7767b25c2ff0ccd8431c6",
+  "sequence_length": 4096,
+  "global_batch_sequences": 128,
+  "total_steps": 5120,
+  "training_precision": "bf16",
+  "seed": 0
+}
